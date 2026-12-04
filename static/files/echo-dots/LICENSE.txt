@@ -1,0 +1,8 @@
+Echo Dot 5 USB pad guide for Dupont pins (cannoli-dupont-guide.stl).
+
+The guide is a remix of "Echo Dot 5th gen usb pogo" by Niels (TheRealNiels):
+https://makerworld.com/en/models/3726713-echo-dot-5th-gen-usb-pogo-guide
+The original's pegs, standoffs and bar are unchanged; the nose that holds the Dupont pins is new.
+
+The original is licensed Creative Commons Attribution-NonCommercial-ShareAlike (CC BY-NC-SA),
+and this remix is shared under the same licence.
